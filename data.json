@@ -1,0 +1,42 @@
+[
+
+{
+  "nome": "Flamengo" ,
+  "descricao": "Clube de Regatas do Flamengo" ,
+  "ano": "1895",
+  "link":"https://www.flamengo.com.br/"
+
+},
+
+{
+
+  "nome": "Real Madrid" ,
+  "descricao": "Real Madrid Club de Fútbol" ,
+  "ano": "1902",
+  "link":"https://www.realmadrid.com/pt-PT"
+},
+{
+  "nome": "FC Barcelona",
+  "descricao": "Futbol Club Barcelona",
+  "ano": "1899",
+  "link": "https://www.fcbarcelona.com/"
+},
+{
+  "nome": "Manchester United",
+  "descricao": "Manchester United Football Club",
+  "ano": "1878",
+  "link": "https://www.manutd.com/"
+},
+{
+  "nome": "Corinthians",
+  "descricao": "Sport Club Corinthians Paulista",
+  "ano": "1910",
+  "link": "https://www.corinthians.com.br/"
+},
+{
+  "nome": "Palmeiras",
+  "descricao": "Sociedade Esportiva Palmeiras",
+  "ano": "1914",
+  "link": "https://www.palmeiras.com.br/"
+}
+]
